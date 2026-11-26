@@ -29,11 +29,12 @@ Virtual project folders for OpenCode Desktop. Sessions can be organized into cus
 
 ## Areas of Development
 
-| | |
-|:--|:--|
-| Artificial Intelligence | Search Engines & Information Retrieval |
-| Desktop Applications | Developer Tools |
-| Workflow Automation | Software Infrastructure |
+- Artificial Intelligence
+- Search Engines & Information Retrieval
+- Desktop Applications
+- Developer Tools
+- Workflow Automation
+- Software Infrastructure
 
 ## Technology Stack
 
